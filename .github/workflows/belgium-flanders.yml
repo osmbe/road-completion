@@ -30,6 +30,7 @@ concurrency:
 
 env:
   MAPROULETTE_CHALLENGE_ID: 24090
+  MAPROULETTE_BBOX: "2.5,49.5,6.4,51.51"
   WEGENREGISTER_URL: "https://download.vlaanderen.be/bff/v1/Orders/480308/download/f5caa4db-9ad9-4464-bcea-96ec997c488e"
   WEGENREGISTER_DATE: "20251107"
 
@@ -92,6 +93,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       - name: Upload MapRoulette false positive
         uses: actions/upload-artifact@v7
         with:

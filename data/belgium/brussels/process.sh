@@ -1,7 +1,6 @@
 #!/bin/sh
 
 MAPROULETTE_CHALLENGE=14675
-URBIS_DATE="20251004"
 
 # Make script directory working directory
 
@@ -12,7 +11,7 @@ cd `dirname "$(realpath $0)"`
 mkdir -p "./source/"
 
 if [ ! -d "./source/UrbISVector" ]; then
-  wget -O "./source/UrbISVector.zip" "https://urbisdownload.datastore.brussels/UrbIS/Vector/M8/UrbIS-Vector/GPKG/UrbISVector_31370_GPKG_04000_${URBIS_DATE}.zip"
+  wget -O "./source/UrbISVector.zip" "https://urbisdownload.datastore.brussels/LastVersion/UrbISVector_31370_GPKG_04000_lastversion.zip"
   unzip "./source/UrbISVector.zip" -d "./source/UrbISVector/"
 fi
 

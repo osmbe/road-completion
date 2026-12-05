@@ -30,6 +30,7 @@ concurrency:
 
 env:
   MAPROULETTE_CHALLENGE_ID: 14681
+  MAPROULETTE_BBOX: "2.5,49.5,6.4,51.51"
 
 jobs:
 
@@ -82,6 +83,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       - name: Upload MapRoulette false positive
         uses: actions/upload-artifact@v7
         with:
@@ -156,6 +158,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       # - name: Upload MapRoulette false positive
       #   uses: actions/upload-artifact@v7
       #   with:
@@ -230,6 +233,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       # - name: Upload MapRoulette false positive
       #   uses: actions/upload-artifact@v7
       #   with:
@@ -304,6 +308,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       # - name: Upload MapRoulette false positive
       #   uses: actions/upload-artifact@v7
       #   with:
@@ -378,6 +383,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       # - name: Upload MapRoulette false positive
       #   uses: actions/upload-artifact@v7
       #   with:
