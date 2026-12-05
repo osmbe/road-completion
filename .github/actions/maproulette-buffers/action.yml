@@ -4,12 +4,15 @@ inputs:
   challenge-id:
     description: "MapRoulette challenge id"
     required: true
+  bbox:
+    description: "Bounding box parameter for MapRoulette API"
+    required: true
 # outputs:
 runs:
   using: "composite"
   steps:
     - name: Download MapRoulette false positive
-      run: wget -O "maproulette.geojson" "https://maproulette.org/api/v2/challenge/view/${{ inputs.challenge-id }}?status=2"
+      run: wget -O "maproulette.geojson" "https://maproulette.org/api/v2/challenge/view/${{ inputs.challenge-id }}?status=2&bbox=${{ inputs.bbox }}"
       shell: bash
     - name: Generate MapRoulette buffers
       run: node "script/buffer.js" --radius=20 "maproulette.geojson" "maproulette-buffers.geojson"

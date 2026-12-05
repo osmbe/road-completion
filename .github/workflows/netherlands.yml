@@ -30,6 +30,7 @@ concurrency:
 
 env:
   MAPROULETTE_CHALLENGE_ID: 17332
+  MAPROULETTE_BBOX: "2.53,50.75,7.22,55.77"
 
 jobs:
 
@@ -82,6 +83,7 @@ jobs:
         uses: ./.github/actions/maproulette-buffers
         with:
           challenge-id: ${{ env.MAPROULETTE_CHALLENGE_ID }}
+          bbox: ${{ env.MAPROULETTE_BBOX }}
       - name: Upload MapRoulette false positive
         uses: actions/upload-artifact@v7
         with:
