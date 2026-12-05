@@ -30,7 +30,6 @@ concurrency:
 
 env:
   MAPROULETTE_CHALLENGE_ID: 14675
-  URBIS_DATE: "20261107"
 
 jobs:
 
@@ -58,8 +57,8 @@ jobs:
           country: europe/belgium
       - name: Download & Unzip UrbIS data
         run: |
-          wget "https://urbisdownload.datastore.brussels/UrbIS/Vector/M8/UrbIS-Vector/GPKG/UrbISVector_31370_GPKG_04000_${{ env.URBIS_DATE }}.zip"
-          unzip "UrbISVector_31370_GPKG_04000_${{ env.URBIS_DATE }}.zip"
+          wget "https://urbisdownload.datastore.brussels/LastVersion/UrbISVector_31370_GPKG_04000_lastversion.zip"
+          unzip "UrbISVector_31370_GPKG_04000_lastversion.zip"
       - name: Convert (and filter) UrbIS to GeoJSON
         run: |
           ogr2ogr -f "GeoJSON" -progress \
