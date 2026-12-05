@@ -1,7 +1,7 @@
 #!/bin/sh
 
 MAPROULETTE_CHALLENGE=14675
-URBIS_DATE="20251004"
+URBIS_DATE="20261107"
 
 # Make script directory working directory
 

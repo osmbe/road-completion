@@ -30,7 +30,7 @@ concurrency:
 
 env:
   MAPROULETTE_CHALLENGE_ID: 14675
-  URBIS_DATE: "20251004"
+  URBIS_DATE: "20261107"
 
 jobs:
 
